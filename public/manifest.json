@@ -1,0 +1,41 @@
+{
+  "short_name": "FitForge",
+  "name": "FitForge — Dein Fitness-Coach",
+  "description": "Interaktive Trainingspläne, detaillierte 3D-Muskelkarte und Fortschritts-Tracking — alles an einem Ort.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "categories": ["health", "fitness", "sports"],
+  "lang": "de-DE",
+  "shortcuts": [
+    {
+      "name": "Trainingsplan",
+      "short_name": "Plan",
+      "description": "Zum Trainingsplan",
+      "url": "/planer"
+    },
+    {
+      "name": "Fortschritt",
+      "short_name": "Progress",
+      "description": "Fortschritt ansehen",
+      "url": "/progress"
+    }
+  ]
+}
